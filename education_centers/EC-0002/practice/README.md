@@ -1,0 +1,8 @@
+# RE:CORRECTION CENTER VIEW
+
+- 교육센터: 구리 교육센터
+- center_id: EC-0002
+- 폴더: practice
+- 용도: 전문 실습 공간
+
+본사 공개 승인 완료 자료만 등록합니다. 이 안내 파일은 미디어 콘텐츠가 아닙니다.
